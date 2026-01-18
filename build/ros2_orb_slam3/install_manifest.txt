@@ -1,0 +1,4 @@
+/home/khai/ros2_test/install/ros2_orb_slam3/lib/ros2_orb_slam3/mono_node_cpp
+/home/khai/ros2_test/install/ros2_orb_slam3/lib/liborb_slam3_lib.so.
+/home/khai/ros2_test/install/ros2_orb_slam3/lib/liborb_slam3_lib.so
+/home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/package.dsv

@@ -1,0 +1,23 @@
+[  0%] Built target ament_cmake_python_copy_ros2_orb_slam3
+[ 90%] Built target orb_slam3_lib
+[ 93%] [32mBuilding CXX object CMakeFiles/mono_node_cpp.dir/src/mono_example.cpp.o[0m
+running egg_info
+writing ros2_orb_slam3.egg-info/PKG-INFO
+writing dependency_links to ros2_orb_slam3.egg-info/dependency_links.txt
+writing top-level names to ros2_orb_slam3.egg-info/top_level.txt
+reading manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'
+writing manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'
+[ 93%] Built target ament_cmake_python_build_ros2_orb_slam3_egg
+[ 96%] [32m[1mLinking CXX executable mono_node_cpp[0m
+[100%] Built target mono_node_cpp
+-- Install configuration: ""
+-- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/include
+-- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/include/ros2_orb_slam3
+-- Installing: /home/khai/ros2_test/install/ros2_orb_slam3/lib/ros2_orb_slam3/mono_node_cpp
+-- Set runtime path of "/home/khai/ros2_test/install/ros2_orb_slam3/lib/ros2_orb_slam3/mono_node_cpp" to ""
+-- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/lib/liborb_slam3_lib.so.
+-- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/lib/liborb_slam3_lib.so
+-- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3-1.5.0-py3.10.egg-info
+-- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3
+Listing '/home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3'...
+-- Installing: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/package.dsv

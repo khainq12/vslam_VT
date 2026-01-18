@@ -1,0 +1,70 @@
+[0.009s] Invoking command in '/home/khai/ros2_test/build/ros2_orb_slam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/khai/ros2_test/src/ros2_orb_slam3 -DCMAKE_INSTALL_PREFIX=/home/khai/ros2_test/install/ros2_orb_slam3
+[0.097s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.157s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.171s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.204s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.206s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.212s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.222s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.234s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.275s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.277s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.301s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.348s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[0.349s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.376s] -- Found cv_bridge: 3.2.1 (/home/khai/ros2_ws/install/cv_bridge/share/cv_bridge/cmake)
+[0.394s] -- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+[0.550s] -- Configuring done
+[0.583s] -- Generating done
+[0.590s] -- Build files have been written to: /home/khai/ros2_test/build/ros2_orb_slam3
+[0.600s] Invoked command in '/home/khai/ros2_test/build/ros2_orb_slam3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/khai/ros2_test/src/ros2_orb_slam3 -DCMAKE_INSTALL_PREFIX=/home/khai/ros2_test/install/ros2_orb_slam3
+[0.602s] Invoking command in '/home/khai/ros2_test/build/ros2_orb_slam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/khai/ros2_test/build/ros2_orb_slam3 -- -j8 -l8
+[0.649s] [  0%] Built target ament_cmake_python_symlink_ros2_orb_slam3
+[0.671s] [35m[1mConsolidate compiler generated dependencies of target orb_slam3_lib[0m
+[0.785s] [ 90%] Built target orb_slam3_lib
+[0.796s] [35m[1mConsolidate compiler generated dependencies of target mono_node_cpp[0m
+[0.831s] [100%] Built target mono_node_cpp
+[0.869s] running egg_info
+[0.869s] writing ros2_orb_slam3.egg-info/PKG-INFO
+[0.869s] writing dependency_links to ros2_orb_slam3.egg-info/dependency_links.txt
+[0.870s] writing top-level names to ros2_orb_slam3.egg-info/top_level.txt
+[0.872s] reading manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'
+[0.872s] writing manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'
+[0.896s] [100%] Built target ament_cmake_python_build_ros2_orb_slam3_egg
+[0.905s] Invoked command in '/home/khai/ros2_test/build/ros2_orb_slam3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/khai/ros2_test/build/ros2_orb_slam3 -- -j8 -l8
+[0.914s] Invoking command in '/home/khai/ros2_test/build/ros2_orb_slam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/khai/ros2_test/build/ros2_orb_slam3
+[0.919s] -- Install configuration: ""
+[0.920s] -- Execute custom install script
+[0.920s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/lib/libDBoW2.so
+[0.920s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/lib/libg2o.so
+[0.920s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp
+[0.921s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/environment/pythonpath.sh
+[0.921s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/environment/pythonpath.dsv
+[0.921s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3-1.5.0-py3.10.egg-info/PKG-INFO
+[0.921s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3-1.5.0-py3.10.egg-info/SOURCES.txt
+[0.921s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3-1.5.0-py3.10.egg-info/dependency_links.txt
+[0.921s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3-1.5.0-py3.10.egg-info/top_level.txt
+[0.922s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3/__init__.py
+[0.922s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/lib/ros2_orb_slam3/mono_driver_node.py
+[0.922s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ament_index/resource_index/package_run_dependencies/ros2_orb_slam3
+[0.922s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ament_index/resource_index/parent_prefix_path/ros2_orb_slam3
+[0.922s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/environment/ament_prefix_path.sh
+[0.922s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/environment/ament_prefix_path.dsv
+[0.923s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/environment/path.sh
+[0.923s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/environment/path.dsv
+[0.923s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/local_setup.bash
+[0.923s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/local_setup.sh
+[0.923s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/local_setup.zsh
+[0.923s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/local_setup.dsv
+[0.923s] -- Symlinking: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/package.dsv
+[0.931s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ament_index/resource_index/packages/ros2_orb_slam3
+[0.931s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.931s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.931s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/cmake/ros2_orb_slam3Config.cmake
+[0.931s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/cmake/ros2_orb_slam3Config-version.cmake
+[0.931s] -- Up-to-date symlink: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/package.xml
+[0.932s] -- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/lib/ros2_orb_slam3/mono_node_cpp
+[0.932s] -- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/lib/liborb_slam3_lib.so.
+[0.932s] -- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/lib/liborb_slam3_lib.so
+[0.958s] Listing '/home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3'...
+[0.963s] Invoked command in '/home/khai/ros2_test/build/ros2_orb_slam3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/khai/ros2_test/build/ros2_orb_slam3

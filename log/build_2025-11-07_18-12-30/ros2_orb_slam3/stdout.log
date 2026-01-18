@@ -1,0 +1,10 @@
+[  0%] Built target ament_cmake_python_symlink_ros2_orb_slam3
+[ 90%] Built target orb_slam3_lib
+[ 93%] [32mBuilding CXX object CMakeFiles/mono_node_cpp.dir/src/mono_example.cpp.o[0m
+running egg_info
+writing ros2_orb_slam3.egg-info/PKG-INFO
+writing dependency_links to ros2_orb_slam3.egg-info/dependency_links.txt
+writing top-level names to ros2_orb_slam3.egg-info/top_level.txt
+reading manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'
+writing manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'
+[ 93%] Built target ament_cmake_python_build_ros2_orb_slam3_egg

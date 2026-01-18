@@ -1,0 +1,25 @@
+[0.010s] Invoking command in '/home/khai/ros2_test/build/ros2_orb_slam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/khai/ros2_test/build/ros2_orb_slam3 -- -j8 -l8
+[0.062s] [  0%] Built target ament_cmake_python_copy_ros2_orb_slam3
+[0.095s] [ 90%] Built target orb_slam3_lib
+[0.112s] [35m[1mConsolidate compiler generated dependencies of target mono_node_cpp[0m
+[0.141s] [100%] Built target mono_node_cpp
+[0.305s] running egg_info
+[0.305s] writing ros2_orb_slam3.egg-info/PKG-INFO
+[0.305s] writing dependency_links to ros2_orb_slam3.egg-info/dependency_links.txt
+[0.305s] writing top-level names to ros2_orb_slam3.egg-info/top_level.txt
+[0.307s] reading manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'
+[0.307s] writing manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'
+[0.335s] [100%] Built target ament_cmake_python_build_ros2_orb_slam3_egg
+[0.345s] Invoked command in '/home/khai/ros2_test/build/ros2_orb_slam3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/khai/ros2_test/build/ros2_orb_slam3 -- -j8 -l8
+[0.355s] Invoking command in '/home/khai/ros2_test/build/ros2_orb_slam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/khai/ros2_test/build/ros2_orb_slam3
+[0.363s] -- Install configuration: ""
+[0.363s] -- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/include
+[0.363s] -- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/include/ros2_orb_slam3
+[0.363s] -- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/lib/ros2_orb_slam3/mono_node_cpp
+[0.363s] -- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/lib/liborb_slam3_lib.so.
+[0.363s] -- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/lib/liborb_slam3_lib.so
+[0.363s] -- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3-1.5.0-py3.10.egg-info
+[0.363s] -- Up-to-date: /home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3
+[0.390s] Listing '/home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages/ros2_orb_slam3'...
+[0.394s] -- Installing: /home/khai/ros2_test/install/ros2_orb_slam3/share/ros2_orb_slam3/package.dsv
+[0.396s] Invoked command in '/home/khai/ros2_test/build/ros2_orb_slam3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/khai/ros2_test/build/ros2_orb_slam3

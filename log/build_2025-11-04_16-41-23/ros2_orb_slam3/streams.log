@@ -1,0 +1,100 @@
+[0.014s] Invoking command in '/home/khai/ros2_test/build/ros2_orb_slam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khai/ros2_ws/install/realsense2_ros_mqtt_bridge:/home/khai/ros2_ws/install/opencv_tests:/home/khai/ros2_ws/install/depthai_examples:/opt/ros/humble /usr/bin/cmake /home/khai/ros2_test/src/ros2_orb_slam3 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/khai/ros2_test/install/ros2_orb_slam3
+[0.099s] -- The C compiler identification is GNU 11.4.0
+[0.158s] -- The CXX compiler identification is GNU 11.4.0
+[0.166s] -- Detecting C compiler ABI info
+[0.241s] -- Detecting C compiler ABI info - done
+[0.247s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.247s] -- Detecting C compile features
+[0.248s] -- Detecting C compile features - done
+[0.251s] -- Detecting CXX compiler ABI info
+[0.326s] -- Detecting CXX compiler ABI info - done
+[0.334s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.334s] -- Detecting CXX compile features
+[0.334s] -- Detecting CXX compile features - done
+[0.510s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Interpreter 
+[0.518s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.607s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.667s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.746s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.754s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.765s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.780s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.800s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.878s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.882s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.915s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.926s] -- Looking for pthread.h
+[1.013s] -- Looking for pthread.h - found
+[1.014s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.101s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.102s] -- Found Threads: TRUE  
+[1.165s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[1.168s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.201s] -- Found cv_bridge: 3.2.1 (/home/khai/ros2_ws/install/cv_bridge/share/cv_bridge/cmake)
+[1.219s] -- Found OpenCV: /usr (found suitable version "4.5.4", minimum required is "4.2") 
+[1.239s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL 
+[1.243s] -- Found image_transport: 3.1.12 (/opt/ros/humble/share/image_transport/cmake)
+[1.475s] -- Configuring done
+[1.498s] -- Generating done
+[1.504s] -- Build files have been written to: /home/khai/ros2_test/build/ros2_orb_slam3
+[1.512s] Invoked command in '/home/khai/ros2_test/build/ros2_orb_slam3' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khai/ros2_ws/install/realsense2_ros_mqtt_bridge:/home/khai/ros2_ws/install/opencv_tests:/home/khai/ros2_ws/install/depthai_examples:/opt/ros/humble /usr/bin/cmake /home/khai/ros2_test/src/ros2_orb_slam3 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/khai/ros2_test/install/ros2_orb_slam3
+[1.514s] Invoking command in '/home/khai/ros2_test/build/ros2_orb_slam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khai/ros2_ws/install/realsense2_ros_mqtt_bridge:/home/khai/ros2_ws/install/opencv_tests:/home/khai/ros2_ws/install/depthai_examples:/opt/ros/humble /usr/bin/cmake --build /home/khai/ros2_test/build/ros2_orb_slam3 -- -j8 -l8
+[1.572s] [  6%] [32mBuilding CXX object CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/System.cc.o[0m
+[1.573s] [  6%] [32mBuilding CXX object CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/LocalMapping.cc.o[0m
+[1.573s] [  9%] [32mBuilding CXX object CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/LoopClosing.cc.o[0m
+[1.573s] [ 15%] [32mBuilding CXX object CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/ORBextractor.cc.o[0m
+[1.574s] [ 15%] [32mBuilding CXX object CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/FrameDrawer.cc.o[0m
+[1.574s] [ 18%] [32mBuilding CXX object CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/Tracking.cc.o[0m
+[1.574s] [ 21%] [32mBuilding CXX object CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/ORBmatcher.cc.o[0m
+[1.586s] [ 21%] Built target ament_cmake_python_symlink_ros2_orb_slam3
+[1.599s] [ 25%] [32mBuilding CXX object CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/Converter.cc.o[0m
+[4.112s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[4.113s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[4.113s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/src/Converter.cc:19[m[K:
+[4.113s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:74:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[4.113s]    62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[4.113s]       |                                                                          [01;35m[K^~~~~~~~~~[m[K
+[4.113s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[4.113s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[4.113s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:25[m[K,
+[4.113s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/src/Converter.cc:19[m[K:
+[4.114s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.114s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[4.114s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[4.147s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[4.147s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[4.147s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/src/Converter.cc:19[m[K:
+[4.147s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:82:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[4.147s]    59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[4.148s]       |                                                                                  [01;35m[K^~~~~~~~~~[m[K
+[4.148s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[4.148s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[4.148s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:25[m[K,
+[4.148s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/src/Converter.cc:19[m[K:
+[4.148s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.148s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[4.148s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[4.148s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[4.149s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[4.149s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/src/Converter.cc:19[m[K:
+[4.149s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:82:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[4.149s]    60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[4.149s]       |                                                                                  [01;35m[K^~~~~~~~~~[m[K
+[4.150s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[4.150s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[4.150s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:25[m[K,
+[4.150s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/src/Converter.cc:19[m[K:
+[4.150s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.150s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[4.150s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[4.608s] gmake[2]: *** [CMakeFiles/orb_slam3_lib.dir/build.make:174: CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/Converter.cc.o] Interrupt
+[4.608s] gmake[2]: *** [CMakeFiles/orb_slam3_lib.dir/build.make:146: CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/ORBmatcher.cc.o] Interrupt
+[4.608s] gmake[2]: *** [CMakeFiles/orb_slam3_lib.dir/build.make:160: CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/FrameDrawer.cc.o] Interrupt
+[4.608s] gmake[2]: *** [CMakeFiles/orb_slam3_lib.dir/build.make:118: CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/LoopClosing.cc.o] Interrupt
+[4.609s] gmake[2]: *** [CMakeFiles/orb_slam3_lib.dir/build.make:132: CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/ORBextractor.cc.o] Interrupt
+[4.609s] gmake[2]: *** [CMakeFiles/orb_slam3_lib.dir/build.make:76: CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/System.cc.o] Interrupt
+[4.609s] gmake[2]: *** [CMakeFiles/orb_slam3_lib.dir/build.make:104: CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/LocalMapping.cc.o] Interrupt
+[4.609s] gmake[2]: *** [CMakeFiles/orb_slam3_lib.dir/build.make:90: CMakeFiles/orb_slam3_lib.dir/orb_slam3/src/Tracking.cc.o] Interrupt
+[4.609s] gmake[1]: *** [CMakeFiles/Makefile2:142: CMakeFiles/orb_slam3_lib.dir/all] Interrupt
+[4.610s] gmake: *** [Makefile:146: all] Interrupt
+[4.653s] Invoked command in '/home/khai/ros2_test/build/ros2_orb_slam3' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khai/ros2_ws/install/realsense2_ros_mqtt_bridge:/home/khai/ros2_ws/install/opencv_tests:/home/khai/ros2_ws/install/depthai_examples:/opt/ros/humble /usr/bin/cmake --build /home/khai/ros2_test/build/ros2_orb_slam3 -- -j8 -l8

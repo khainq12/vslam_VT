@@ -1,0 +1,458 @@
+[0.012s] Invoking command in '/home/khai/ros2_test/build/ros2_orb_slam3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/khai/ros2_test/build/ros2_orb_slam3 -- -j8 -l8
+[0.136s] [  0%] Built target ament_cmake_python_symlink_ros2_orb_slam3
+[0.185s] [ 90%] Built target orb_slam3_lib
+[0.232s] [ 93%] [32mBuilding CXX object CMakeFiles/mono_node_cpp.dir/src/mono_example.cpp.o[0m
+[0.387s] running egg_info
+[0.388s] writing ros2_orb_slam3.egg-info/PKG-INFO
+[0.388s] writing dependency_links to ros2_orb_slam3.egg-info/dependency_links.txt
+[0.388s] writing top-level names to ros2_orb_slam3.egg-info/top_level.txt
+[0.392s] reading manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'
+[0.392s] writing manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'
+[0.420s] [ 93%] Built target ament_cmake_python_build_ros2_orb_slam3_egg
+[4.664s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:44[m[K,
+[4.664s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[4.664s] [01m[K/opt/ros/humble/include/image_transport/image_transport/image_transport.h:32:89:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: Warning: This header is deprecated. Use 'image_transport.hpp' instead[m[K’
+[4.665s]    32 | Warning: This header is deprecated. Use 'image_transport.hpp' instead"[01;36m[K)[m[K
+[4.665s]       |                                                                       [01;36m[K^[m[K
+[4.665s] 
+[4.863s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:30[m[K,
+[4.863s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[4.863s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[4.863s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[4.864s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[4.864s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[4.864s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[4.864s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[4.864s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[4.864s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/ImuTypes.h:[m[K In member function ‘[01m[Kvoid ORB_SLAM3::IMU::Preintegrated::printMeasurements() const[m[K’:
+[4.864s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/ImuTypes.h:204:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<ORB_SLAM3::IMU::Preintegrated::integrable>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[4.864s]   204 |         for(int i=0; [01;35m[Ki<mvMeasurements.size()[m[K; i++){
+[4.864s]       |                      [01;35m[K~^~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.947s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[4.947s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[4.947s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[4.947s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[4.947s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[4.947s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[4.947s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[4.947s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[4.948s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[4.948s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[4.948s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[4.948s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:[m[K At global scope:
+[4.948s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:74:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[4.948s]    62 | igen::Map<Matrix<double, D, D>, Matrix<double,D,D>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[4.948s]       |                                                             [01;35m[K^~~~~~~~~~[m[K
+[4.948s] 
+[4.948s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[4.948s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[4.948s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[4.948s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[4.948s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.949s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[4.949s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[4.967s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[4.967s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[4.967s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[4.968s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[4.968s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[4.968s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[4.968s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[4.968s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[4.968s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[4.968s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[4.968s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[4.968s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:82:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[4.968s]    59 | Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[4.968s]       |                                                             [01;35m[K^~~~~~~~~~[m[K
+[4.968s] 
+[4.968s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[4.968s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[4.968s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[4.968s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[4.969s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.969s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[4.969s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[4.969s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[4.969s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[4.969s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[4.969s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[4.969s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[4.969s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[4.969s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[4.969s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[4.969s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[4.969s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[4.969s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[4.970s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:82:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[4.970s]    60 | Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & [01;35m[KAlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[4.970s]       |                                                             [01;35m[K^~~~~~~~~~[m[K
+[4.970s] 
+[4.970s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[4.970s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[4.970s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[4.970s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[4.970s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[4.970s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[4.970s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.374s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[5.374s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.375s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.375s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.375s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.375s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.375s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.375s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.375s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.375s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.375s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.375s] /home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘[01m[Kclass g2o::BaseVertex<3, Eigen::Matrix<double, 3, 1> >[m[K’:
+[5.375s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_sba.h:40:35:[m[K   required from here
+[5.375s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.375s]    62 |  Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[5.375s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.375s] 
+[5.375s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.375s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.375s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.375s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.375s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.375s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.376s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.400s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[5.400s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.400s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.400s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.400s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.400s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.400s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.400s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.400s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.400s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.400s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.400s] /home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘[01m[Kclass g2o::BaseVertex<6, g2o::SE3Quat>[m[K’:
+[5.400s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:59:33:[m[K   required from here
+[5.400s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.401s]    62 |  Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[5.401s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.401s] 
+[5.401s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.401s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.401s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.401s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.401s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.401s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.401s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.430s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.430s] /home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<6, g2o::SE3Quat, g2o::VertexSE3Expmap, g2o::VertexSE3Expmap>[m[K’:
+[5.430s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:83:24:[m[K   required from here
+[5.430s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.430s]    59 | ::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[5.430s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.430s] 
+[5.430s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.430s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.430s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.430s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.430s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.431s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.431s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[5.431s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.431s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.431s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.431s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.431s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.431s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.431s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.431s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.431s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.431s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.431s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.431s]    60 | ::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[5.431s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.431s] 
+[5.431s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.432s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.432s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.432s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.432s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.432s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.432s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.490s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[5.490s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.490s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.490s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.490s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.490s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.490s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.490s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.490s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.490s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.491s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.491s] /home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>[m[K’:
+[5.491s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:114:35:[m[K   required from here
+[5.491s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.491s]    59 | ::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[5.491s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.491s] 
+[5.491s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.491s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.491s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.491s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.491s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.491s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.491s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.503s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.503s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.503s]    60 | ::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[5.503s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.503s] 
+[5.503s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.503s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.503s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.503s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.503s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.503s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.558s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.558s] /home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<3, Eigen::Matrix<double, 3, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>[m[K’:
+[5.558s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:146:41:[m[K   required from here
+[5.558s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.558s]    59 | ::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[5.558s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.558s] 
+[5.558s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.558s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.558s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.558s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.559s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.559s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.559s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.559s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.559s]    60 | ::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[5.559s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.559s] 
+[5.559s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.559s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.559s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.559s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.559s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.559s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.754s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37[m[K,
+[5.754s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.754s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.754s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.754s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.754s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.754s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.754s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.754s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.754s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.754s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.754s] /home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of ‘[01m[Kclass g2o::BaseVertex<7, g2o::Sim3>[m[K’:
+[5.754s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:48:35:[m[K   required from here
+[5.754s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.754s]    62 |  Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned >  HessianBlockType;
+[5.754s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.754s] 
+[5.754s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.754s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.754s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.755s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.755s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.755s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.755s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.784s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[5.784s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.784s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.784s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.784s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.785s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.785s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.785s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.785s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.785s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.785s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.785s] /home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<7, g2o::Sim3, g2o::VertexSim3Expmap, g2o::VertexSim3Expmap>[m[K’:
+[5.785s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:99:27:[m[K   required from here
+[5.785s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.785s]    59 | ::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[5.785s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.785s] 
+[5.785s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.785s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.786s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.786s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.786s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.786s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.786s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.786s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[5.786s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.786s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.786s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.786s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.786s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.786s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.786s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.787s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.787s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.787s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.787s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.787s]    60 | ::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[5.787s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.787s] 
+[5.787s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.787s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.787s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.787s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.787s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.787s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.787s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.828s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[5.828s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.828s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.828s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.828s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.828s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.828s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.829s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.829s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.829s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.829s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.829s] /home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of ‘[01m[Kclass g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSim3Expmap>[m[K’:
+[5.829s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:130:36:[m[K   required from here
+[5.829s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.829s]    59 | ::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockType;
+[5.829s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.829s] 
+[5.829s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.829s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.829s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.829s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.829s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.829s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.829s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[5.841s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38[m[K,
+[5.841s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26[m[K,
+[5.841s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33[m[K,
+[5.841s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28[m[K,
+[5.841s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23[m[K,
+[5.842s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24[m[K,
+[5.842s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[5.842s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[5.842s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[5.842s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[5.842s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.842s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:[m[K [01;35m[Kwarning: [m[K‘[01m[KEigen::AlignedBit[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[5.842s]    60 | ::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::[01;35m[KFlags & AlignedBit[m[K ? Aligned : Unaligned > HessianBlockTransposedType;
+[5.842s]       |                                                       [01;35m[K~~~~~~^~~~~~~~~~~~[m[K
+[5.842s] 
+[5.842s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:161[m[K,
+[5.842s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[5.842s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33[m[K,
+[5.842s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[5.842s] [01m[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:[m[K [01;36m[Knote: [m[Kdeclared here
+[5.842s]   167 | EIGEN_DEPRECATED const unsigned int [01;36m[KAlignedBit[m[K = 0x80;
+[5.842s]       |                                     [01;36m[K^~~~~~~~~~[m[K
+[6.388s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Atlas.h:27[m[K,
+[6.388s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:25[m[K,
+[6.388s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[6.388s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[6.389s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[6.389s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[6.389s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[6.389s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:[m[K In constructor ‘[01m[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(std::vector<float>)[m[K’:
+[6.389s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:102:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM3::KannalaBrandt8::precision[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.389s]   102 |         const float [01;35m[Kprecision[m[K;
+[6.389s]       |                     [01;35m[K^~~~~~~~~[m[K
+[6.389s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:88:26:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.389s]    88 |         std::vector<int> [01;35m[KmvLappingArea[m[K;
+[6.389s]       |                          [01;35m[K^~~~~~~~~~~~~[m[K
+[6.389s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Atlas.h:27[m[K,
+[6.389s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:25[m[K,
+[6.389s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[6.389s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[6.389s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[6.389s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[6.390s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[6.390s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:47:9:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.390s]    47 |         [01;35m[KKannalaBrandt8[m[K(const std::vector<float> _vParameters) : GeometricCamera(_vParameters), precision(1e-6), mvLappingArea(2,0) ,tvr(nullptr) {
+[6.390s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[6.390s] In file included from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Atlas.h:27[m[K,
+[6.390s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:25[m[K,
+[6.390s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23[m[K,
+[6.390s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26[m[K,
+[6.390s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31[m[K,
+[6.390s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47[m[K,
+[6.390s]                  from [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:1[m[K:
+[6.390s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:[m[K In constructor ‘[01m[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(std::vector<float>, float)[m[K’:
+[6.390s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:102:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM3::KannalaBrandt8::precision[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.390s]   102 |         const float [01;35m[Kprecision[m[K;
+[6.390s]       |                     [01;35m[K^~~~~~~~~[m[K
+[6.390s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:88:26:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.390s]    88 |         std::vector<int> [01;35m[KmvLappingArea[m[K;
+[6.390s]       |                          [01;35m[K^~~~~~~~~~~~~[m[K
+[6.390s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:53:9:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.390s]    53 |         [01;35m[KKannalaBrandt8[m[K(const std::vector<float> _vParameters, const float _precision) : GeometricCamera(_vParameters),
+[6.390s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[6.390s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:[m[K In constructor ‘[01m[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(ORB_SLAM3::KannalaBrandt8*)[m[K’:
+[6.390s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:102:21:[m[K [01;35m[Kwarning: [m[K‘[01m[KORB_SLAM3::KannalaBrandt8::precision[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.390s]   102 |         const float [01;35m[Kprecision[m[K;
+[6.390s]       |                     [01;35m[K^~~~~~~~~[m[K
+[6.391s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:88:26:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.391s]    88 |         std::vector<int> [01;35m[KmvLappingArea[m[K;
+[6.391s]       |                          [01;35m[K^~~~~~~~~~~~~[m[K
+[6.391s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:59:9:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[6.391s]    59 |         [01;35m[KKannalaBrandt8[m[K(KannalaBrandt8* pKannala) : GeometricCamera(pKannala->mvParameters), precision(pKannala->precision), mvLappingArea(2,0) ,tvr(nullptr) {
+[6.391s]       |         [01;35m[K^~~~~~~~~~~~~~[m[K
+[7.172s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[7.172s] [01m[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:18:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = class MonocularMode[m[K’ {aka ‘[01m[Kclass MonocularMode[m[K’} has no member named ‘[01m[KmpSLAM[m[K’
+[7.172s]    18 |     mpSLAM = node->[01;31m[KmpSLAM[m[K;
+[7.172s]       |                    [01;31m[K^~~~~~[m[K
+[11.534s] gmake[2]: *** [CMakeFiles/mono_node_cpp.dir/build.make:76: CMakeFiles/mono_node_cpp.dir/src/mono_example.cpp.o] Error 1
+[11.534s] gmake[1]: *** [CMakeFiles/Makefile2:168: CMakeFiles/mono_node_cpp.dir/all] Error 2
+[11.534s] gmake: *** [Makefile:146: all] Error 2
+[11.536s] Invoked command in '/home/khai/ros2_test/build/ros2_orb_slam3' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/khai/ros2_test/build/ros2_orb_slam3 -- -j8 -l8

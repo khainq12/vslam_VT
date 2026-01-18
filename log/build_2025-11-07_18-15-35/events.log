@@ -1,0 +1,568 @@
+[0.000000] (-) TimerEvent: {}
+[0.000328] (ros2_orb_slam3) JobQueued: {'identifier': 'ros2_orb_slam3', 'dependencies': OrderedDict()}
+[0.000450] (ros2_orb_slam3) JobStarted: {'identifier': 'ros2_orb_slam3'}
+[0.006724] (ros2_orb_slam3) JobProgress: {'identifier': 'ros2_orb_slam3', 'progress': 'cmake'}
+[0.007261] (ros2_orb_slam3) JobProgress: {'identifier': 'ros2_orb_slam3', 'progress': 'build'}
+[0.007963] (ros2_orb_slam3) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/khai/ros2_test/build/ros2_orb_slam3', '--', '-j8', '-l8'], 'cwd': '/home/khai/ros2_test/build/ros2_orb_slam3', 'env': OrderedDict([('G2O_ROOT', '/home/khai/Dev/ORB_SLAM3/Thirdparty/g2o'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HADOOP_CONF_DIR', '/home/khai/hadoop/etc/hadoop'), ('LANGUAGE', 'en_US:en'), ('USER', 'khai'), ('LC_TIME', 'vi_VN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/khai/ros2_test/install/ros2_orb_slam3/lib:/usr/local/lib:/home/khai/hadoop/lib/native:/home/khai/Dev/ORB_SLAM3/lib:/home/khai/Dev/ORB_SLAM3/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/khai'), ('OLDPWD', '/home/khai/ros2_test'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/khai/.nvm/versions/node/v22.21.0/bin'), ('NVM_INC', '/home/khai/.nvm/versions/node/v22.21.0/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'vi_VN.UTF-8'), ('HADOOP_COMMON_LIB_NATIVE_DIR', '/home/khai/hadoop/lib/native'), ('SYSTEMD_EXEC_PID', '18247'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/khai/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/khai/ros2_test/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'khai'), ('IGN_GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('ORB_SLAM3_ROOT', '/home/khai/Dev/ORB_SLAM3'), ('USERNAME', 'khai'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/opt/ros/humble/share'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/khai/.nvm/versions/node/v22.21.0/bin:/opt/ros/humble/bin:/home/khai/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/sbt/bin:/home/khai/hadoop/bin:/home/khai/hadoop/sbin:/usr/lib/jvm/java-17-openjdk-amd64/bin'), ('SESSION_MANAGER', 'local/khai-Inspiron-15-3520:@/tmp/.ICE-unix/2119,unix/khai-Inspiron-15-3520:/tmp/.ICE-unix/2119'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'vi_VN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/1c1d0b97_4ce6_48c9_b174_d47d5c95fc61'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('DBOW2_ROOT', '/home/khai/Dev/ORB_SLAM3/Thirdparty/DBoW2'), ('LC_TELEPHONE', 'vi_VN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZE5MF3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.153'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/khai/ros2_test/install/ros2_orb_slam3:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'vi_VN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('IGN_GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('LC_MEASUREMENT', 'vi_VN.UTF-8'), ('GAZEBO_RESOURCE_PATH', '/opt/ros/humble/share'), ('LC_IDENTIFICATION', 'vi_VN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('JAVA_HOME', '/usr/lib/jvm/java-17-openjdk-amd64'), ('PWD', '/home/khai/ros2_test/build/ros2_orb_slam3'), ('TURTLEBOT3_MODEL', 'waffle'), ('ORB_SLAM3_DIR', '/home/khai/Dev/ORB_SLAM3'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('NVM_CD_FLAGS', ''), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/khai/ros2_test/install/ros2_orb_slam3/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'vi_VN.UTF-8'), ('LC_PAPER', 'vi_VN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('HADOOP_HOME', '/home/khai/hadoop'), ('CMAKE_PREFIX_PATH', '/home/khai/ros2_test/install/ros2_orb_slam3:/home/khai/Dev/ORB_SLAM3::/opt/ros/humble')]), 'shell': False}
+[0.061302] (ros2_orb_slam3) StdoutLine: {'line': b'[  0%] Built target ament_cmake_python_symlink_ros2_orb_slam3\n'}
+[0.097933] (ros2_orb_slam3) StdoutLine: {'line': b'[ 90%] Built target orb_slam3_lib\n'}
+[0.099813] (-) TimerEvent: {}
+[0.114456] (ros2_orb_slam3) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target mono_node_cpp\x1b[0m\n'}
+[0.143892] (ros2_orb_slam3) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding CXX object CMakeFiles/mono_node_cpp.dir/src/mono_example.cpp.o\x1b[0m\n'}
+[0.199901] (-) TimerEvent: {}
+[0.300171] (-) TimerEvent: {}
+[0.302378] (ros2_orb_slam3) StdoutLine: {'line': b'running egg_info\n'}
+[0.304488] (ros2_orb_slam3) StdoutLine: {'line': b'writing ros2_orb_slam3.egg-info/PKG-INFO\n'}
+[0.304644] (ros2_orb_slam3) StdoutLine: {'line': b'writing dependency_links to ros2_orb_slam3.egg-info/dependency_links.txt\n'}
+[0.304736] (ros2_orb_slam3) StdoutLine: {'line': b'writing top-level names to ros2_orb_slam3.egg-info/top_level.txt\n'}
+[0.307322] (ros2_orb_slam3) StdoutLine: {'line': b"reading manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'\n"}
+[0.307679] (ros2_orb_slam3) StdoutLine: {'line': b"writing manifest file 'ros2_orb_slam3.egg-info/SOURCES.txt'\n"}
+[0.338375] (ros2_orb_slam3) StdoutLine: {'line': b'[ 93%] Built target ament_cmake_python_build_ros2_orb_slam3_egg\n'}
+[0.400295] (-) TimerEvent: {}
+[0.500569] (-) TimerEvent: {}
+[0.600884] (-) TimerEvent: {}
+[0.701210] (-) TimerEvent: {}
+[0.801534] (-) TimerEvent: {}
+[0.901865] (-) TimerEvent: {}
+[1.002168] (-) TimerEvent: {}
+[1.102457] (-) TimerEvent: {}
+[1.202745] (-) TimerEvent: {}
+[1.303021] (-) TimerEvent: {}
+[1.403315] (-) TimerEvent: {}
+[1.503594] (-) TimerEvent: {}
+[1.603865] (-) TimerEvent: {}
+[1.704157] (-) TimerEvent: {}
+[1.804659] (-) TimerEvent: {}
+[1.905127] (-) TimerEvent: {}
+[2.005504] (-) TimerEvent: {}
+[2.105820] (-) TimerEvent: {}
+[2.206149] (-) TimerEvent: {}
+[2.306454] (-) TimerEvent: {}
+[2.406836] (-) TimerEvent: {}
+[2.507260] (-) TimerEvent: {}
+[2.607703] (-) TimerEvent: {}
+[2.708043] (-) TimerEvent: {}
+[2.808317] (-) TimerEvent: {}
+[2.908623] (-) TimerEvent: {}
+[3.008965] (-) TimerEvent: {}
+[3.109296] (-) TimerEvent: {}
+[3.209592] (-) TimerEvent: {}
+[3.309918] (-) TimerEvent: {}
+[3.410230] (-) TimerEvent: {}
+[3.510536] (-) TimerEvent: {}
+[3.610836] (-) TimerEvent: {}
+[3.711112] (-) TimerEvent: {}
+[3.811414] (-) TimerEvent: {}
+[3.911843] (-) TimerEvent: {}
+[4.012241] (-) TimerEvent: {}
+[4.112679] (-) TimerEvent: {}
+[4.213252] (-) TimerEvent: {}
+[4.313565] (-) TimerEvent: {}
+[4.413896] (-) TimerEvent: {}
+[4.514238] (-) TimerEvent: {}
+[4.596193] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:44\x1b[m\x1b[K,\n'}
+[4.596397] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[4.596475] (ros2_orb_slam3) StderrLine: {'line': b"\x1b[01m\x1b[K/opt/ros/humble/include/image_transport/image_transport/image_transport.h:32:89:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[K#pragma message: Warning: This header is deprecated. Use 'image_transport.hpp' instead\x1b[m\x1b[K\xe2\x80\x99\n"}
+[4.596546] (ros2_orb_slam3) StderrLine: {'line': b'   32 | #pragma message ("Warning: This header is deprecated. Use \'image_transport.hpp\' instead"\x1b[01;36m\x1b[K)\x1b[m\x1b[K\n'}
+[4.596608] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                                         \x1b[01;36m\x1b[K^\x1b[m\x1b[K\n'}
+[4.614347] (-) TimerEvent: {}
+[4.714686] (-) TimerEvent: {}
+[4.785668] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:30\x1b[m\x1b[K,\n'}
+[4.785825] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[4.785871] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[4.785909] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[4.785945] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[4.785982] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[4.786018] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[4.786053] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[4.786088] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[4.786125] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/ImuTypes.h:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ORB_SLAM3::IMU::Preintegrated::printMeasurements() const\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.786163] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/ImuTypes.h:204:23:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<ORB_SLAM3::IMU::Preintegrated::integrable>::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.786214] (ros2_orb_slam3) StderrLine: {'line': b'  204 |         for(int i=0; \x1b[01;35m\x1b[Ki<mvMeasurements.size()\x1b[m\x1b[K; i++){\n'}
+[4.786252] (ros2_orb_slam3) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K~^~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.814917] (-) TimerEvent: {}
+[4.872499] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37\x1b[m\x1b[K,\n'}
+[4.872662] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[4.872710] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[4.872752] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[4.872798] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[4.872850] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[4.872889] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[4.872926] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[4.872964] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[4.873001] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[4.873043] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[4.873080] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:\x1b[m\x1b[K At global scope:\n'}
+[4.873120] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:74:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.873185] (ros2_orb_slam3) StderrLine: {'line': b'   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::Flags & \x1b[01;35m\x1b[KAlignedBit\x1b[m\x1b[K ? Aligned : Unaligned >  HessianBlockType;\n'}
+[4.873241] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.873283] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[4.873321] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[4.873357] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[4.873395] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[4.873436] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[4.873472] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[4.873507] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.893630] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[4.893836] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[4.893884] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[4.893925] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[4.893963] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[4.894001] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[4.894039] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[4.894094] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[4.894149] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[4.894203] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[4.894259] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[4.894313] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:82:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.894373] (ros2_orb_slam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::Flags & \x1b[01;35m\x1b[KAlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[4.894428] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                                  \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.894503] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[4.894564] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[4.894621] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[4.894680] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[4.894736] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[4.894810] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[4.894869] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.894928] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[4.894997] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[4.895058] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[4.895100] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[4.895140] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[4.895177] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[4.895214] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[4.895279] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[4.895341] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[4.895388] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[4.895441] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[4.895503] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:82:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[4.895568] (ros2_orb_slam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::Flags & \x1b[01;35m\x1b[KAlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[4.895623] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                                  \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.895665] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[4.895722] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[4.895762] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[4.895816] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[4.895854] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[4.895891] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[4.895934] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.915011] (-) TimerEvent: {}
+[5.015510] (-) TimerEvent: {}
+[5.116252] (-) TimerEvent: {}
+[5.216721] (-) TimerEvent: {}
+[5.294266] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37\x1b[m\x1b[K,\n'}
+[5.294517] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.294601] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.294671] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.294751] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.294841] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.294984] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.295091] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.295191] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.295272] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.295361] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.295446] (ros2_orb_slam3) StderrLine: {'line': b'/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseVertex<3, Eigen::Matrix<double, 3, 1> >\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.295533] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_sba.h:40:35:\x1b[m\x1b[K   required from here\n'}
+[5.295610] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.295704] (ros2_orb_slam3) StderrLine: {'line': b'   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned >  HessianBlockType;\n'}
+[5.295797] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                  \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.295881] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.295959] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.296039] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.296127] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.296213] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.296292] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.296372] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.316781] (-) TimerEvent: {}
+[5.322896] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37\x1b[m\x1b[K,\n'}
+[5.323145] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.323217] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.323287] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.323365] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.323430] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.323497] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.323564] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.323628] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.323690] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.323755] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.323834] (ros2_orb_slam3) StderrLine: {'line': b'/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseVertex<6, g2o::SE3Quat>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.323902] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:59:33:\x1b[m\x1b[K   required from here\n'}
+[5.323967] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.324050] (ros2_orb_slam3) StderrLine: {'line': b'   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned >  HessianBlockType;\n'}
+[5.324115] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                  \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.324180] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.324250] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.324315] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.324380] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.324445] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.324507] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.324573] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.351753] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[5.352009] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.352085] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.352175] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.352245] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.352319] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.352383] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.352454] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.352517] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.352590] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.352655] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.352719] (ros2_orb_slam3) StderrLine: {'line': b'/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseBinaryEdge<6, g2o::SE3Quat, g2o::VertexSE3Expmap, g2o::VertexSE3Expmap>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.352796] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:83:24:\x1b[m\x1b[K   required from here\n'}
+[5.352864] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.352934] (ros2_orb_slam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[5.353006] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.353072] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.353138] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.353204] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.353271] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.353343] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.353429] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.353508] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.353581] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[5.353654] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.353720] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.353800] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.353877] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.353947] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.354017] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.354090] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.354161] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.354233] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.354309] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.354375] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.354459] (ros2_orb_slam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[5.354526] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.354598] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.354668] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.354744] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.354826] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.354901] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.354966] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.355031] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.416872] (-) TimerEvent: {}
+[5.417810] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[5.418027] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.418080] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.418122] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.418162] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.418202] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.418242] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.418280] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.418319] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.418359] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.418399] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.418450] (ros2_orb_slam3) StderrLine: {'line': b'/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.418493] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:114:35:\x1b[m\x1b[K   required from here\n'}
+[5.418534] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.418576] (ros2_orb_slam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[5.418613] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.418648] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.418684] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.418718] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.418753] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.418797] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.418833] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.418868] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.430863] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[5.431014] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.431054] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.431103] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.431139] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.431175] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.431211] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.431246] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.431282] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.431320] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.431355] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.431390] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.431429] (ros2_orb_slam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[5.431491] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.431544] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.431592] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.431635] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.431691] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.431754] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.431820] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.431870] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.489704] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[5.490015] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.490061] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.490102] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.490139] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.490174] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.490211] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.490247] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.490283] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.490320] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.490356] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.490392] (ros2_orb_slam3) StderrLine: {'line': b'/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseBinaryEdge<3, Eigen::Matrix<double, 3, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSE3Expmap>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.490433] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:146:41:\x1b[m\x1b[K   required from here\n'}
+[5.490471] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.490532] (ros2_orb_slam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[5.490570] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.490607] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.490644] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.490681] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.490716] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.490755] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.490799] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.490836] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.490872] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[5.490908] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.490945] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.490982] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.491018] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.491052] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.491092] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.491127] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.491161] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.491195] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.491229] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.491264] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.491304] (ros2_orb_slam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[5.491339] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.491374] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.491409] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.491444] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.491479] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.491513] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.491548] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.491584] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.516971] (-) TimerEvent: {}
+[5.617333] (-) TimerEvent: {}
+[5.717824] (-) TimerEvent: {}
+[5.719731] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:37\x1b[m\x1b[K,\n'}
+[5.719922] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.719979] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.720034] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.720088] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.720142] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.720195] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.720262] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.720315] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.720371] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.720422] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.720473] (ros2_orb_slam3) StderrLine: {'line': b'/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseVertex<7, g2o::Sim3>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.720538] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:48:35:\x1b[m\x1b[K   required from here\n'}
+[5.720600] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_vertex.h:62:72:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.720661] (ros2_orb_slam3) StderrLine: {'line': b'   62 |     typedef Eigen::Map<Matrix<double, D, D>, Matrix<double,D,D>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned >  HessianBlockType;\n'}
+[5.720719] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                  \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.720779] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.720851] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.720910] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.720973] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.721026] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.721083] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.721137] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.751984] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[5.752167] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.752213] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.752255] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.752295] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.752333] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.752380] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.752433] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.752488] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.752543] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.752598] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.752653] (ros2_orb_slam3) StderrLine: {'line': b'/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseBinaryEdge<7, g2o::Sim3, g2o::VertexSim3Expmap, g2o::VertexSim3Expmap>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.752823] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:99:27:\x1b[m\x1b[K   required from here\n'}
+[5.752886] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.752948] (ros2_orb_slam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[5.753006] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.753064] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.753127] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.753186] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.753236] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.753290] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.753348] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.753401] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.753462] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[5.753525] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.753630] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.753704] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.753814] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.753870] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.753911] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.753953] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.753992] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.754039] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.754084] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.754144] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.754219] (ros2_orb_slam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[5.754264] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.754307] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.754346] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.754387] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.754425] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.754463] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.754500] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.754539] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.794074] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[5.794310] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.794371] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.794429] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.794488] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.794543] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.794599] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.794652] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.794724] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.794790] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.794867] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.794908] (ros2_orb_slam3) StderrLine: {'line': b'/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h: In instantiation of \xe2\x80\x98\x1b[01m\x1b[Kclass g2o::BaseBinaryEdge<2, Eigen::Matrix<double, 2, 1>, g2o::VertexSBAPointXYZ, g2o::VertexSim3Expmap>\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[5.794965] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_seven_dof_expmap.h:130:36:\x1b[m\x1b[K   required from here\n'}
+[5.795019] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:59:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.795083] (ros2_orb_slam3) StderrLine: {'line': b'   59 |       typedef Eigen::Map<Matrix<double, Di, Dj>, Matrix<double, Di, Dj>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockType;\n'}
+[5.795128] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.795166] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.795202] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.795244] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.795303] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.795351] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.795389] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.795426] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.807824] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/types_six_dof_expmap.h:38\x1b[m\x1b[K,\n'}
+[5.807984] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Converter.h:26\x1b[m\x1b[K,\n'}
+[5.808029] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Frame.h:33\x1b[m\x1b[K,\n'}
+[5.808069] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/KeyFrame.h:28\x1b[m\x1b[K,\n'}
+[5.808105] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/MapPoint.h:23\x1b[m\x1b[K,\n'}
+[5.808141] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:24\x1b[m\x1b[K,\n'}
+[5.808176] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[5.808211] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[5.808256] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[5.808291] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[5.808327] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.808362] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/Thirdparty/g2o/g2o/types/../core/base_binary_edge.h:60:80:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KEigen::AlignedBit\x1b[m\x1b[K\xe2\x80\x99 is deprecated [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[5.808407] (ros2_orb_slam3) StderrLine: {'line': b'   60 |       typedef Eigen::Map<Matrix<double, Dj, Di>, Matrix<double, Dj, Di>::\x1b[01;35m\x1b[KFlags & AlignedBit\x1b[m\x1b[K ? Aligned : Unaligned > HessianBlockTransposedType;\n'}
+[5.808443] (ros2_orb_slam3) StderrLine: {'line': b'      |                                                                          \x1b[01;35m\x1b[K~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.808479] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Core:161\x1b[m\x1b[K,\n'}
+[5.808516] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/eigen3/Eigen/Dense:1\x1b[m\x1b[K,\n'}
+[5.808550] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:33\x1b[m\x1b[K,\n'}
+[5.808589] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[5.808626] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/eigen3/Eigen/src/Core/util/Constants.h:167:37:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[5.808661] (ros2_orb_slam3) StderrLine: {'line': b'  167 | EIGEN_DEPRECATED const unsigned int \x1b[01;36m\x1b[KAlignedBit\x1b[m\x1b[K = 0x80;\n'}
+[5.808697] (ros2_orb_slam3) StderrLine: {'line': b'      |                                     \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[5.817924] (-) TimerEvent: {}
+[5.918233] (-) TimerEvent: {}
+[6.018599] (-) TimerEvent: {}
+[6.118852] (-) TimerEvent: {}
+[6.219152] (-) TimerEvent: {}
+[6.319456] (-) TimerEvent: {}
+[6.380370] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Atlas.h:27\x1b[m\x1b[K,\n'}
+[6.380599] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:25\x1b[m\x1b[K,\n'}
+[6.380648] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[6.380691] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[6.380731] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[6.380785] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[6.380831] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[6.380872] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(std::vector<float>)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.381016] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:102:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::precision\x1b[m\x1b[K\xe2\x80\x99 will be initialized after [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.381058] (ros2_orb_slam3) StderrLine: {'line': b'  102 |         const float \x1b[01;35m\x1b[Kprecision\x1b[m\x1b[K;\n'}
+[6.381096] (ros2_orb_slam3) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[6.381140] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:88:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.381182] (ros2_orb_slam3) StderrLine: {'line': b'   88 |         std::vector<int> \x1b[01;35m\x1b[KmvLappingArea\x1b[m\x1b[K;\n'}
+[6.381223] (ros2_orb_slam3) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.381264] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Atlas.h:27\x1b[m\x1b[K,\n'}
+[6.381303] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:25\x1b[m\x1b[K,\n'}
+[6.381341] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[6.381380] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[6.381423] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[6.381471] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[6.381511] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[6.381550] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:47:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  when initialized here [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.381592] (ros2_orb_slam3) StderrLine: {'line': b'   47 |         \x1b[01;35m\x1b[KKannalaBrandt8\x1b[m\x1b[K(const std::vector<float> _vParameters) : GeometricCamera(_vParameters), precision(1e-6), mvLappingArea(2,0) ,tvr(nullptr) {\n'}
+[6.381631] (ros2_orb_slam3) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.381669] (ros2_orb_slam3) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Atlas.h:27\x1b[m\x1b[K,\n'}
+[6.381707] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/FrameDrawer.h:25\x1b[m\x1b[K,\n'}
+[6.381745] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Viewer.h:23\x1b[m\x1b[K,\n'}
+[6.381850] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/Tracking.h:26\x1b[m\x1b[K,\n'}
+[6.381890] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/System.h:31\x1b[m\x1b[K,\n'}
+[6.381929] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/include/ros2_orb_slam3/common.hpp:47\x1b[m\x1b[K,\n'}
+[6.382012] (ros2_orb_slam3) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:10\x1b[m\x1b[K:\n'}
+[6.382049] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(std::vector<float>, float)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.382090] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:102:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::precision\x1b[m\x1b[K\xe2\x80\x99 will be initialized after [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.382131] (ros2_orb_slam3) StderrLine: {'line': b'  102 |         const float \x1b[01;35m\x1b[Kprecision\x1b[m\x1b[K;\n'}
+[6.382166] (ros2_orb_slam3) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[6.382203] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:88:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.382240] (ros2_orb_slam3) StderrLine: {'line': b'   88 |         std::vector<int> \x1b[01;35m\x1b[KmvLappingArea\x1b[m\x1b[K;\n'}
+[6.382275] (ros2_orb_slam3) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.382311] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:53:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  when initialized here [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.382348] (ros2_orb_slam3) StderrLine: {'line': b'   53 |         \x1b[01;35m\x1b[KKannalaBrandt8\x1b[m\x1b[K(const std::vector<float> _vParameters, const float _precision) : GeometricCamera(_vParameters),\n'}
+[6.382385] (ros2_orb_slam3) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.382420] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::KannalaBrandt8(ORB_SLAM3::KannalaBrandt8*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.382456] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:102:21:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KORB_SLAM3::KannalaBrandt8::precision\x1b[m\x1b[K\xe2\x80\x99 will be initialized after [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.382494] (ros2_orb_slam3) StderrLine: {'line': b'  102 |         const float \x1b[01;35m\x1b[Kprecision\x1b[m\x1b[K;\n'}
+[6.382529] (ros2_orb_slam3) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[6.382570] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:88:26:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<int> ORB_SLAM3::KannalaBrandt8::mvLappingArea\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.382609] (ros2_orb_slam3) StderrLine: {'line': b'   88 |         std::vector<int> \x1b[01;35m\x1b[KmvLappingArea\x1b[m\x1b[K;\n'}
+[6.382645] (ros2_orb_slam3) StderrLine: {'line': b'      |                          \x1b[01;35m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.382732] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/orb_slam3/include/CameraModels/KannalaBrandt8.h:59:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  when initialized here [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.382880] (ros2_orb_slam3) StderrLine: {'line': b'   59 |         \x1b[01;35m\x1b[KKannalaBrandt8\x1b[m\x1b[K(KannalaBrandt8* pKannala) : GeometricCamera(pKannala->mvParameters), precision(pKannala->precision), mvLappingArea(2,0) ,tvr(nullptr) {\n'}
+[6.382983] (ros2_orb_slam3) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.419577] (-) TimerEvent: {}
+[6.519834] (-) TimerEvent: {}
+[6.620152] (-) TimerEvent: {}
+[6.720489] (-) TimerEvent: {}
+[6.820868] (-) TimerEvent: {}
+[6.921250] (-) TimerEvent: {}
+[7.021598] (-) TimerEvent: {}
+[7.121910] (-) TimerEvent: {}
+[7.172653] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[7.172846] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:20:18:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing element_type = class MonocularMode\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass MonocularMode\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KmpSLAM\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.172910] (ros2_orb_slam3) StderrLine: {'line': b'   20 |         if(node->\x1b[01;31m\x1b[KmpSLAM\x1b[m\x1b[K){  // <-- d\xc3\xb9ng node->mpSLAM\n'}
+[7.172962] (ros2_orb_slam3) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[7.173338] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:22:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing element_type = class MonocularMode\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass MonocularMode\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KmpSLAM\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.173429] (ros2_orb_slam3) StderrLine: {'line': b'   22 |             node->\x1b[01;31m\x1b[KmpSLAM\x1b[m\x1b[K->SaveKeyFrameTrajectoryTUM("KeyFrameTrajectory.txt");\n'}
+[7.173475] (ros2_orb_slam3) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[7.173513] (ros2_orb_slam3) StderrLine: {'line': b'\x1b[01m\x1b[K/home/khai/ros2_test/src/ros2_orb_slam3/src/mono_example.cpp:23:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing element_type = class MonocularMode\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kclass MonocularMode\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[KmpSLAM\x1b[m\x1b[K\xe2\x80\x99\n'}
+[7.173552] (ros2_orb_slam3) StderrLine: {'line': b'   23 |             node->\x1b[01;31m\x1b[KmpSLAM\x1b[m\x1b[K->SaveTrajectoryTUM("FrameTrajectory.txt");\n'}
+[7.173588] (ros2_orb_slam3) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[7.222096] (-) TimerEvent: {}
+[7.322425] (-) TimerEvent: {}
+[7.422748] (-) TimerEvent: {}
+[7.523038] (-) TimerEvent: {}
+[7.623373] (-) TimerEvent: {}
+[7.723657] (-) TimerEvent: {}
+[7.824033] (-) TimerEvent: {}
+[7.924347] (-) TimerEvent: {}
+[8.024611] (-) TimerEvent: {}
+[8.124861] (-) TimerEvent: {}
+[8.225150] (-) TimerEvent: {}
+[8.325537] (-) TimerEvent: {}
+[8.425851] (-) TimerEvent: {}
+[8.526145] (-) TimerEvent: {}
+[8.626454] (-) TimerEvent: {}
+[8.726746] (-) TimerEvent: {}
+[8.827044] (-) TimerEvent: {}
+[8.927346] (-) TimerEvent: {}
+[9.027744] (-) TimerEvent: {}
+[9.128127] (-) TimerEvent: {}
+[9.228442] (-) TimerEvent: {}
+[9.328741] (-) TimerEvent: {}
+[9.429134] (-) TimerEvent: {}
+[9.529454] (-) TimerEvent: {}
+[9.629755] (-) TimerEvent: {}
+[9.730041] (-) TimerEvent: {}
+[9.830353] (-) TimerEvent: {}
+[9.930666] (-) TimerEvent: {}
+[10.030958] (-) TimerEvent: {}
+[10.131258] (-) TimerEvent: {}
+[10.231605] (-) TimerEvent: {}
+[10.331945] (-) TimerEvent: {}
+[10.432240] (-) TimerEvent: {}
+[10.532633] (-) TimerEvent: {}
+[10.632936] (-) TimerEvent: {}
+[10.733355] (-) TimerEvent: {}
+[10.833682] (-) TimerEvent: {}
+[10.933994] (-) TimerEvent: {}
+[11.034271] (-) TimerEvent: {}
+[11.134633] (-) TimerEvent: {}
+[11.234943] (-) TimerEvent: {}
+[11.335232] (-) TimerEvent: {}
+[11.340439] (ros2_orb_slam3) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/mono_node_cpp.dir/build.make:76: CMakeFiles/mono_node_cpp.dir/src/mono_example.cpp.o] Error 1\n'}
+[11.340661] (ros2_orb_slam3) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:168: CMakeFiles/mono_node_cpp.dir/all] Error 2\n'}
+[11.340879] (ros2_orb_slam3) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[11.342605] (ros2_orb_slam3) CommandEnded: {'returncode': 2}
+[11.351659] (ros2_orb_slam3) JobEnded: {'identifier': 'ros2_orb_slam3', 'rc': 2}
+[11.362181] (-) EventReactorShutdown: {}
